@@ -1,0 +1,16 @@
+{
+  "name": "markforge",
+  "private": true,
+  "packageManager": "pnpm@10.8.0",
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,yellow \"pnpm dev:web\" \"pnpm dev:api\"",
+    "dev:web": "pnpm --filter @markforge/web dev",
+    "dev:api": "pnpm --filter @markforge/api dev",
+    "build": "pnpm --filter @markforge/web build",
+    "lint": "pnpm --filter @markforge/web lint",
+    "typecheck": "pnpm --filter @markforge/web typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
